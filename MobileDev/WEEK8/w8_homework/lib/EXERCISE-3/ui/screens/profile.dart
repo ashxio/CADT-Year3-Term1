@@ -57,7 +57,6 @@ class ProfileApp extends StatelessWidget {
 
           const SizedBox(height: 20),
 
-          // Generate ProfileTile widgets from profile.tiles
           for (final tile in profile.tiles)
             ProfileTile(
               icon: tile.icon,

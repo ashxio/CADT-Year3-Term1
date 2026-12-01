@@ -92,5 +92,6 @@
   // TELEMETRY
   "telemetry.telemetryLevel": "off",
   "telemetry.feedback.enabled": false,
-  "telemetry.editStats.details.enabled": false
+  "telemetry.editStats.details.enabled": false,
+  "cmake.sourceDirectory": "C:/Users/U-ser/Documents/Year3/MobileDev/WEEK8/w8_homework/windows"
 }
