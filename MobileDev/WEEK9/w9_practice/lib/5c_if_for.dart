@@ -6,6 +6,8 @@
 // - But here child: expects a single widget....
 // - How can we do?
 
+// ignore_for_file: file_names
+
 import 'package:flutter/material.dart';
 
 class StockLabel extends StatelessWidget {
@@ -16,7 +18,8 @@ class StockLabel extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Center(
-      child: if (inStock) const Text('In stock') else const Text('Sold out'),
+      child: inStock ? const Text('In stock') : const Text('Sold out'),
     );
   }
 }
+

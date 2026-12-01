@@ -19,19 +19,23 @@ class OrderButtons extends StatelessWidget {
     return Column(
       children: [
         GestureDetector(
-          onTap: sayHello(),
+          onTap: sayHello,
           child: const Text('Say hello'),
         ),
         GestureDetector(
-          onTap: order,
+          onTap: () => order('latte'),
           child: const Text('Order a latte'),
         ),
         GestureDetector(
-          onTap: { order('mocha'); },
+          onTap: () {
+            order('mocha');
+          },
           child: const Text('Order a mocha'),
         ),
         GestureDetector(
-          onTap: { print('Bye') },
+          onTap: () {
+            print('Bye');
+          },
           child: const Text('Say bye'),
         ),
       ],

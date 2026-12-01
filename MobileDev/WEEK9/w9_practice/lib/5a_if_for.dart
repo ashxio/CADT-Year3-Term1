@@ -20,12 +20,10 @@ class OrderSummary extends StatelessWidget {
     return Column(
       children: [
         const Text('Your order'),
-        for (var item in items) {
+        for (var item in items)
           Text(item),
-        },
-        if (isMember) {
+        if (isMember)
           const Text('Member: -10%'),
-        },
       ],
     );
   }

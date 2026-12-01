@@ -1,11 +1,13 @@
-import './model/expense.dart';
-void main() {
-final coffee = Expense(
-title: 'Expresso',
-amount: 4.50,
-date: DateTime.now(),
-category: ExpenseType.food,
-);
+import 'package:flutter/material.dart';
 
-print(coffee.id);
+import 'ui/expenses/expenses_screen.dart';
+ 
+
+void main() {
+  runApp(
+    const MaterialApp(
+      debugShowCheckedModeBanner: false,
+      home: ExpensesScreen(),
+    ),
+  );
 }

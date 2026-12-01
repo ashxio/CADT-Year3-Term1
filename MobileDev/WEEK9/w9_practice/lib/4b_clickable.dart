@@ -4,7 +4,11 @@
 import 'package:flutter/material.dart';
 
 class FruitButton extends StatelessWidget {
-  const FruitButton({super.key, required this.fruit, required this.onSelected});
+  const FruitButton({
+    super.key,
+    required this.fruit,
+    required this.onSelected,
+  });
 
   final String fruit;
   final void Function(String) onSelected;
@@ -12,7 +16,7 @@ class FruitButton extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return ElevatedButton(
-      onPressed: onSelected,
+      onPressed: () => onSelected(fruit),
       child: Text(fruit),
     );
   }
